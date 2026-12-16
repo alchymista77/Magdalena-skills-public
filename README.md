@@ -6,7 +6,7 @@ Tento repozitář obsahuje pouze skills, které prošly publikačním postupem: 
 
 ## Skills
 
-- **report-dukaz** (1.0.1) — reporty, ve kterých je každé tvrzení podložené důkazem: ověřená zjištění oddělená od příčin a hypotéz, každé číslo se zdrojem, mezery poctivě uvedené a test čtenářem před odevzdáním. Viz `skills/report-dukaz/`.
+- **report-dukaz** (1.0.2) — reporty, ve kterých je každé tvrzení podložené důkazem: ověřená zjištění oddělená od příčin a hypotéz, každé číslo se zdrojem, mezery poctivě uvedené a test čtenářem před odevzdáním. Viz `skills/report-dukaz/`.
 
 ## Zásady
 

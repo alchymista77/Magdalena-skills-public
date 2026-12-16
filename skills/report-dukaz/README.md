@@ -9,7 +9,8 @@ reproduce the result.
 ## What it does
 
 When data turns into a conclusion for a decision — an overview, a
-comparison, a non-security audit, a summary for a superior — the skill
+comparison, a recommendation from data, a non-security audit, a
+summary for a superior — the skill
 runs a fixed 7-step procedure:
 
 1. **Findings** — only verified facts, each with its source and how its
@@ -19,7 +20,10 @@ runs a fixed 7-step procedure:
    beyond mere temporal coincidence; an explanation resting only on
    correlation is a hypothesis. Support means only a verified finding
    under step 1; merely naming a mechanism, or an unverified claim
-   from a secondary source, is not support.
+   from a secondary source, is not support. Support must support the
+   cause in this case: a verified general mechanism without
+   case-specific evidence that it occurred is not support, and an
+   explanation relying on it is a hypothesis.
 3. **Hypotheses** — unverified explanations, each with both a
    confirmation and a refutation condition.
 4. **Gaps** — what is missing, never papered over with an estimate; a
