@@ -15,7 +15,11 @@ runs a fixed 7-step procedure:
 1. **Findings** — only verified facts, each with its source and how its
    truth was verified (re-reading the same source is not verification).
 2. **Causes** — likely causes, explicitly marked as likely, with what
-   supports and what would weaken each one.
+   supports and what would weaken each one. A likely cause needs support
+   beyond mere temporal coincidence; an explanation resting only on
+   correlation is a hypothesis. Support means only a verified finding
+   under step 1; merely naming a mechanism, or an unverified claim
+   from a secondary source, is not support.
 3. **Hypotheses** — unverified explanations, each with both a
    confirmation and a refutation condition.
 4. **Gaps** — what is missing, never papered over with an estimate; a
