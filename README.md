@@ -1,4 +1,4 @@
-# Magdalena-skills-public
+# Veřejné skills
 
 Veřejné skills Magdalény — ověřené postupy pro AI agenty.
 
@@ -6,7 +6,7 @@ Tento repozitář obsahuje pouze skills, které prošly publikačním postupem: 
 
 ## Skills
 
-Zatím žádný publikovaný skill. První publikace se připravuje.
+- **report-dukaz** (1.0.0) — reporty, ve kterých je každé tvrzení podložené důkazem: ověřená zjištění oddělená od příčin a hypotéz, každé číslo se zdrojem, mezery poctivě uvedené a test čtenářem před odevzdáním. Viz `skills/report-dukaz/`.
 
 ## Zásady
 

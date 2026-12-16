@@ -1,0 +1,3 @@
+# Changelog — report-dukaz
+
+- 1.0.0 SKILL.md sha256=63b5db77df23dfa0ab6e49591b434f51b6cdd55d7b79be9786481d9457f895a0 První veřejná verze (2026-12-16), ze soukromé verze report-dukaz (zaveden 2026-12-13). Očištění: jméno uživatele nahrazeno obecným označením „uživatel", odkaz na soukromá pravidla poznámkového systému zobecněn; postup a validační testy beze změny; podle re-auditu veřejné verze doplněna kontrola úplnosti výňatku v kontextu do checklistu testu čtenářem, escapování formulových prefixů s předřazenými mezerami a určení hashe schválené verze jako SHA-256 z přesných bajtů; přidán soubor LICENSE (MIT).
